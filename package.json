@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "生成小红书风格封面图的 skill",
   "type": "module",
-  "main": "handler.ts",
+  "main": "scripts/handler.ts",
   "scripts": {
-    "start": "tsx handler.ts"
+    "start": "tsx scripts/handler.ts"
   },
   "keywords": [
     "xiaohongshu",
