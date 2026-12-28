@@ -4,6 +4,10 @@
 
 ## 使用方式
 
+### 在线试跑（无需本地配置）
+
+如果想先看实际出图效果，再决定是否本地部署或配置 Key，可以直接在浏览器中[在线输入主题生成小红书 3:4 封面图](https://socialistic.ai/zh/skill/xiaohongshu-skills-c52638?utm_source=github&utm_medium=readme&utm_campaign=20261221-social-image-skills&utm_content=hyperlink)（也支持附带参考图片）。
+
 ### 获取 API Key
 
 在使用之前，您需要先获取 API Key：
